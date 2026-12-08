@@ -36,7 +36,7 @@ export function TrustBar() {
   return (
     <section className="w-full py-6 sm:py-8 px-4 sm:px-6 lg:px-8">
       <div className="max-w-6xl mx-auto">
-        <Card className="p-6 sm:p-7 border-stone-200/90 dark:border-amber-500/20 bg-white/80 dark:bg-[#141210]/80 backdrop-blur-md shadow-sm">
+        <Card className="p-6 sm:p-7 border-stone-200/90 dark:border-amber-500/20 bg-stone-50 dark:bg-stone-900 shadow-sm">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
             {stats.map((stat, idx) => (
               <motion.div

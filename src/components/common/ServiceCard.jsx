@@ -35,12 +35,12 @@ export function ServiceCard({
       transition={{ duration: 0.4, delay: index * 0.06 }}
       className="h-full"
     >
-      <Card className="group h-full flex flex-col justify-between hover:shadow-lg hover:border-amber-500/40 hover:-translate-y-1 transition-all duration-300">
+      <Card className="group h-full flex flex-col justify-between hover:border-amber-500/40 motion-safe:hover:-translate-y-1 transition-colors motion-safe:transition-transform duration-200 focus-visible:ring-2 focus-visible:ring-amber-500">
         <div>
           <CardHeader className="p-5 sm:p-6 pb-2">
             {/* Vector Icon */}
             <div
-              className={`mb-3 inline-flex h-11 w-11 items-center justify-center rounded-xl border p-2 shadow-xs transition-transform duration-300 group-hover:scale-105 ${iconColor}`}
+              className={`mb-3 inline-flex h-11 w-11 items-center justify-center rounded-xl border p-2 shadow-xs motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-hover:scale-105 ${iconColor}`}
             >
               {typeof IconComponent === "function" ? (
                 <IconComponent className="h-5 w-5" />

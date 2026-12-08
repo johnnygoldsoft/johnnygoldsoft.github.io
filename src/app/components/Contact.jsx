@@ -150,7 +150,7 @@ export default function Contact({ prefilledData }) {
               <div className="p-3.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800/50 space-y-2">
                 <div className="flex items-center justify-between">
                   <div className="flex items-center gap-1.5 text-[11px] font-bold text-emerald-800 dark:text-emerald-300">
-                    <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                    <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 motion-safe:animate-pulse" />
                     <span>Canal prioritaire</span>
                   </div>
                   <span className="text-[10px] text-emerald-600 dark:text-emerald-400 font-semibold">
@@ -180,8 +180,8 @@ export default function Contact({ prefilledData }) {
                     <IconMail className="w-4 h-4" />
                   </div>
                   <div>
-                    <p className="text-[10px] font-bold uppercase tracking-wider text-stone-400">
-                      Email
+                    <p className="text-xs font-semibold text-stone-500 dark:text-stone-400">
+                      Email direct
                     </p>
                     <p className="text-xs font-bold text-stone-900 dark:text-stone-100 break-all">
                       {emailAddress}
@@ -256,7 +256,7 @@ export default function Contact({ prefilledData }) {
               <form onSubmit={onSubmit} className="space-y-4 sm:space-y-5">
                 {/* Project Type Selector Chips */}
                 <div>
-                  <label className="block text-[11px] font-bold uppercase tracking-wider text-stone-500 dark:text-stone-400 mb-2">
+                  <label className="block text-xs font-semibold text-stone-600 dark:text-stone-300 mb-2">
                     Type de projet ou besoin
                   </label>
                   <div className="flex flex-wrap gap-1.5">
@@ -265,7 +265,7 @@ export default function Contact({ prefilledData }) {
                         key={type}
                         type="button"
                         onClick={() => setSelectedType(type)}
-                        className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
+                        className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition-colors focus-visible:ring-2 focus-visible:ring-amber-500 cursor-pointer ${
                           selectedType === type
                             ? "bg-gradient-to-r from-amber-500 via-amber-400 to-yellow-500 text-stone-950 font-bold shadow-xs"
                             : "bg-stone-100 dark:bg-stone-850 text-stone-600 dark:text-stone-300 hover:bg-stone-200 dark:hover:bg-stone-800 border border-stone-200/60 dark:border-stone-750"
@@ -282,7 +282,7 @@ export default function Contact({ prefilledData }) {
                   <div>
                     <label
                       htmlFor="name"
-                      className="block text-[11px] font-bold uppercase tracking-wider text-stone-600 dark:text-stone-300 mb-1"
+                      className="block text-xs font-semibold text-stone-600 dark:text-stone-300 mb-1"
                     >
                       Votre Nom <span className="text-amber-500">*</span>
                     </label>
@@ -300,7 +300,7 @@ export default function Contact({ prefilledData }) {
                   <div>
                     <label
                       htmlFor="email"
-                      className="block text-[11px] font-bold uppercase tracking-wider text-stone-600 dark:text-stone-300 mb-1"
+                      className="block text-xs font-semibold text-stone-600 dark:text-stone-300 mb-1"
                     >
                       Votre Email <span className="text-amber-500">*</span>
                     </label>
@@ -320,7 +320,7 @@ export default function Contact({ prefilledData }) {
                 <div>
                   <label
                     htmlFor="message"
-                    className="block text-[11px] font-bold uppercase tracking-wider text-stone-600 dark:text-stone-300 mb-1"
+                    className="block text-xs font-semibold text-stone-600 dark:text-stone-300 mb-1"
                   >
                     Votre Message <span className="text-amber-500">*</span>
                   </label>
@@ -362,7 +362,7 @@ export default function Contact({ prefilledData }) {
                       {isSuccess ? (
                         <IconCheck className="w-4 h-4 text-emerald-500 shrink-0" />
                       ) : (
-                        <span className="shrink-0 font-bold">⚠️</span>
+                        <IconSparkles className="w-4 h-4 text-red-500 shrink-0" />
                       )}
                       <span>{result}</span>
                     </motion.div>

@@ -37,7 +37,7 @@ export default function Work() {
       : workData.filter((item) => item.category === selectedCategory);
 
   return (
-    <section id="work" className="w-full px-4 py-20 sm:px-6 lg:px-8 scroll-mt-20">
+    <section id="work" className="w-full px-4 py-20 sm:px-6 lg:px-8 scroll-mt-20 focus-visible:outline-none">
       <div className="mx-auto max-w-6xl">
         {/* Section Header */}
         <SectionTitle
@@ -127,14 +127,14 @@ export default function Work() {
                   Présentation &amp; Objectifs
                 </h4>
                 <p className="mt-1.5 text-xs sm:text-sm text-stone-600 dark:text-stone-300 leading-relaxed">
-                  {activeProject.description}. Ce projet a été développé en mettant l'accent sur l'architecture modulaire, la rapidité d'exécution et une ergonomie sans friction pour l'utilisateur final.
+                  {activeProject.description}. Ce projet a été développé en mettant l’accent sur l’architecture modulaire, la rapidité d’exécution et une ergonomie sans friction pour l’utilisateur final.
                 </p>
               </div>
 
               {/* Technical Highlights Box */}
               <div className="p-4 rounded-xl bg-stone-50 dark:bg-stone-850/80 border border-stone-200/80 dark:border-stone-750 space-y-2.5">
-                <h5 className="text-[11px] font-bold uppercase tracking-wider text-stone-500 dark:text-stone-400">
-                  Garanties Techniques &amp; Architecture
+                <h5 className="text-xs font-semibold text-stone-500 dark:text-stone-400">
+                  Garanties techniques &amp; architecture
                 </h5>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-stone-700 dark:text-stone-300">
                   <div className="flex items-center gap-2">

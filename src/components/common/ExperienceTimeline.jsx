@@ -76,7 +76,7 @@ export function ExperienceTimeline() {
           className="relative pl-6 sm:pl-8 group"
         >
           {/* Timeline Node Bullet */}
-          <div className="absolute -left-[17px] top-3 flex h-8 w-8 items-center justify-center rounded-full border-2 border-amber-500/60 bg-white shadow-sm dark:bg-[#171412] dark:border-amber-500/60 group-hover:scale-110 transition-transform">
+          <div className="absolute -left-[17px] top-3 flex h-8 w-8 items-center justify-center rounded-full border-2 border-amber-500/60 bg-stone-50 shadow-sm dark:bg-stone-900 dark:border-amber-500/60 motion-safe:group-hover:scale-110 motion-safe:transition-transform">
             {item.type === "work" ? (
               <IconBriefcase className="h-3.5 w-3.5 text-amber-600 dark:text-amber-400" />
             ) : item.type === "cert" ? (
@@ -87,9 +87,9 @@ export function ExperienceTimeline() {
           </div>
 
           {/* Timeline Card using shadcn Card */}
-          <Card className="p-4 sm:p-5 hover:border-amber-500/35 hover:shadow-md transition-all">
+          <Card className="p-4 sm:p-5 hover:border-amber-500/35 hover:shadow-md transition-colors">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <span className="text-[11px] font-bold text-amber-600 dark:text-amber-400 tracking-wider uppercase font-mono">
+              <span className="text-xs font-semibold text-amber-600 dark:text-amber-400 font-mono">
                 {item.period}
               </span>
               <Badge

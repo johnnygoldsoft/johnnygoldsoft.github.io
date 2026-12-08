@@ -79,7 +79,7 @@ const DialogContent = React.forwardRef(({ className, children, ...props }, ref) 
             exit={{ opacity: 0, scale: 0.95, y: 15 }}
             transition={{ type: "spring", duration: 0.45, bounce: 0.15 }}
             className={cn(
-              "relative z-10 w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-3xl border border-stone-200/90 bg-white p-6 sm:p-8 shadow-2xl dark:border-amber-500/20 dark:bg-[#171412] dark:text-stone-100",
+              "relative z-10 w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-3xl border border-stone-200/90 bg-white p-6 sm:p-8 shadow-2xl dark:border-amber-500/20 dark:bg-stone-900 dark:text-stone-100 focus-visible:outline-none",
               className
             )}
             {...props}

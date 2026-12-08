@@ -81,7 +81,7 @@ export function BentoGrid() {
                 Jean-Claude Sassou
               </h3>
               <p className="mt-1.5 text-xs sm:text-sm text-stone-600 dark:text-stone-300 leading-relaxed">
-                J'allie rigueur d'ingénierie logicielle et sensibilité ergonomique pour concevoir des produits digitaux performants et durables.
+                J’allie rigueur d’ingénierie logicielle et sensibilité ergonomique pour concevoir des produits digitaux performants et durables.
               </p>
             </div>
           </div>
@@ -101,11 +101,11 @@ export function BentoGrid() {
         <Card className="md:col-span-5 lg:col-span-4 flex flex-col justify-between p-5 sm:p-6">
           <div>
             <div className="flex items-center justify-between mb-3">
-              <span className="text-[10px] font-bold uppercase tracking-wider text-stone-400">
-                Disponibilité &amp; Fuseau
+              <span className="text-xs font-semibold text-stone-500 dark:text-stone-400">
+                Disponibilité &amp; fuseau
               </span>
               <span className="flex h-2 w-2 relative">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                <span className="motion-safe:animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
               </span>
             </div>

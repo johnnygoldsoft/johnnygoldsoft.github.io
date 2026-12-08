@@ -14,7 +14,7 @@ export function BackgroundMatrix() {
       <div className="absolute bottom-[10%] left-[8%] w-[500px] h-[400px] rounded-full bg-amber-600/4 dark:bg-amber-600/8 blur-[140px]" />
 
       {/* Clean Gradient Overlay */}
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#FAF8F5]/60 dark:to-[#0C0A09]/70" />
+      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-stone-50/60 dark:to-stone-950/70" />
     </div>
   );
 }

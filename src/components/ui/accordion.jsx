@@ -60,7 +60,7 @@ const AccordionItem = React.forwardRef(({ className, value, children, ...props }
     ref={ref}
     data-value={value}
     className={cn(
-      "rounded-2xl border border-stone-200/90 bg-white/95 overflow-hidden transition-all duration-200 shadow-xs dark:border-amber-500/15 dark:bg-[#171412]/95",
+      "rounded-2xl border border-stone-200/90 bg-white overflow-hidden transition-colors duration-200 shadow-xs dark:border-amber-500/15 dark:bg-stone-900",
       className
     )}
     {...props}
@@ -87,7 +87,7 @@ const AccordionTrigger = React.forwardRef(
         onClick={() => toggleItem && toggleItem(itemValue)}
         aria-expanded={isOpen}
         className={cn(
-          "flex w-full items-center justify-between p-4 sm:p-5 text-left font-bold text-sm sm:text-base text-stone-900 dark:text-stone-100 transition-all hover:text-amber-600 dark:hover:text-amber-400 cursor-pointer select-none",
+          "flex w-full items-center justify-between p-4 sm:p-5 text-left font-bold text-sm sm:text-base text-stone-900 dark:text-stone-100 transition-colors hover:text-amber-600 dark:hover:text-amber-400 cursor-pointer select-none focus-visible:ring-2 focus-visible:ring-amber-500",
           className
         )}
         {...props}
@@ -95,7 +95,7 @@ const AccordionTrigger = React.forwardRef(
         <span>{children}</span>
         <div
           className={cn(
-            "h-7 w-7 rounded-full flex items-center justify-center shrink-0 border border-stone-200 dark:border-stone-700 bg-stone-50 dark:bg-stone-850 transition-transform duration-300",
+            "h-7 w-7 rounded-full flex items-center justify-center shrink-0 border border-stone-200 dark:border-stone-700 bg-stone-50 dark:bg-stone-850 motion-safe:transition-transform motion-safe:duration-300",
             isOpen
               ? "rotate-180 text-amber-600 dark:text-amber-400 border-amber-500/35"
               : "text-stone-400"

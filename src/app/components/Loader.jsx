@@ -21,7 +21,7 @@ export default function Loader({ children }) {
             initial={{ opacity: 1 }}
             exit={{ opacity: 0, scale: 0.98 }}
             transition={{ duration: 0.45, ease: "easeInOut" }}
-            className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#0C0A09] text-stone-100"
+            className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-stone-950 text-stone-100"
           >
             {/* Ambient Backlight */}
             <div className="absolute h-64 w-64 rounded-full bg-amber-500/10 blur-3xl pointer-events-none" />
@@ -43,8 +43,8 @@ export default function Loader({ children }) {
               />
 
               {/* Central Monogram Square */}
-              <div className="absolute flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-[#1C1917] to-[#141210] border border-amber-500/40 shadow-lg shadow-amber-500/20">
-                <span className="font-mono font-black text-sm text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 tracking-wider">
+              <div className="absolute flex h-11 w-11 items-center justify-center rounded-xl bg-stone-900 border border-amber-500/40 shadow-lg shadow-amber-500/20">
+                <span className="font-bold text-sm text-amber-400">
                   JG
                 </span>
               </div>
@@ -52,11 +52,11 @@ export default function Loader({ children }) {
 
             {/* Brand Title */}
             <div className="mt-6 flex flex-col items-center">
-              <span className="font-mono text-xs font-bold tracking-[0.28em] uppercase text-stone-200">
+              <span className="font-bold text-xs text-stone-200">
                 Johnny Gold Soft
               </span>
-              <span className="text-[10px] tracking-widest uppercase text-amber-500/80 font-medium mt-1">
-                Atelier Digital &bull; Lomé
+              <span className="text-xs text-amber-500/80 font-medium mt-1">
+                Atelier digital, Lomé
               </span>
             </div>
 

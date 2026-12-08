@@ -23,14 +23,14 @@ export function TechMarquee() {
   return (
     <div className="relative w-full overflow-hidden py-4">
       {/* Gradient masks */}
-      <div className="pointer-events-none absolute left-0 top-0 bottom-0 w-16 bg-gradient-to-r from-[#FAF8F5] dark:from-[#171412] to-transparent z-10" />
-      <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-16 bg-gradient-to-l from-[#FAF8F5] dark:from-[#171412] to-transparent z-10" />
+      <div className="pointer-events-none absolute left-0 top-0 bottom-0 w-16 bg-gradient-to-r from-stone-50 dark:from-stone-950 to-transparent z-10" />
+      <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-16 bg-gradient-to-l from-stone-50 dark:from-stone-950 to-transparent z-10" />
 
-      <div className="animate-marquee flex items-center gap-4">
+      <div className="motion-safe:animate-marquee flex items-center gap-4">
         {[...techItems, ...techItems].map((item, idx) => (
           <div
             key={idx}
-            className="flex items-center gap-2.5 rounded-full border border-stone-200/80 bg-white/80 px-4 py-2 text-xs sm:text-sm font-semibold text-stone-800 shadow-xs backdrop-blur-sm transition-transform hover:scale-105 dark:border-stone-800 dark:bg-stone-900/80 dark:text-stone-200 whitespace-nowrap"
+            className="flex items-center gap-2.5 rounded-full border border-stone-200/80 bg-stone-100 px-4 py-2 text-xs sm:text-sm font-semibold text-stone-800 shadow-xs transition-colors dark:border-stone-800 dark:bg-stone-900 dark:text-stone-200 whitespace-nowrap"
           >
             {item.icon ? (
               <Image

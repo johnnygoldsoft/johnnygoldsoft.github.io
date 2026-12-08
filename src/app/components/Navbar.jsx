@@ -66,17 +66,17 @@ export default function Navbar({ isDarkMode, setIsDarkMode }) {
     <>
       {/* Scroll Progress Bar */}
       <div
-        className="fixed top-0 left-0 right-0 h-[2.5px] bg-gradient-to-r from-amber-500 via-amber-400 to-yellow-500 z-50 transition-all duration-100 origin-left"
-        style={{ width: `${scrollProgress}%` }}
+        className="fixed top-0 left-0 right-0 h-[2.5px] bg-gradient-to-r from-amber-500 via-amber-400 to-yellow-500 z-50 origin-left"
+        style={{ transform: `scaleX(${scrollProgress / 100})`, transformOrigin: "left" }}
       />
 
       {/* Floating Island Navbar */}
       <header className="fixed top-0 left-0 right-0 z-40 flex justify-center px-4 pt-3 sm:pt-4 pointer-events-none">
         <nav
-          className={`pointer-events-auto w-full max-w-5xl rounded-full px-4 sm:px-6 py-2.5 sm:py-3 flex items-center justify-between transition-all duration-300 ${
+          className={`pointer-events-auto w-full max-w-5xl rounded-full px-4 sm:px-6 py-2.5 sm:py-3 flex items-center justify-between transition-colors duration-300 focus-visible:outline-none ${
             isScrolled
-              ? "glass-pill shadow-md border border-stone-200/90 dark:border-amber-500/20 dark:bg-[#171412]/90"
-              : "bg-white/70 dark:bg-[#171412]/70 backdrop-blur-md border border-stone-200/70 dark:border-amber-500/10"
+              ? "glass-pill shadow-md border border-stone-200/90 dark:border-amber-500/20"
+              : "bg-white/70 backdrop-blur-md border border-stone-200/70 dark:border-amber-500/10"
           }`}
         >
           {/* Logo Brand */}
@@ -84,7 +84,7 @@ export default function Navbar({ isDarkMode, setIsDarkMode }) {
             href="#top"
             className="flex items-center gap-2.5 group cursor-pointer"
           >
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-amber-500 via-amber-400 to-amber-600 text-stone-950 font-black text-sm shadow-sm group-hover:scale-105 transition-transform">
+            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-amber-500 via-amber-400 to-amber-600 text-stone-950 font-black text-sm shadow-sm motion-safe:group-hover:scale-105 motion-safe:transition-transform">
               JG
             </span>
             <div className="flex flex-col">
@@ -105,7 +105,7 @@ export default function Navbar({ isDarkMode, setIsDarkMode }) {
                 <li key={link.id}>
                   <a
                     href={link.href}
-                    className={`relative px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all duration-200 ${
+                    className={`relative px-3.5 py-1.5 rounded-full text-xs font-semibold transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-amber-500 ${
                       isActive
                         ? "text-amber-700 dark:text-amber-300 font-bold"
                         : "text-stone-600 hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100"
@@ -187,7 +187,7 @@ export default function Navbar({ isDarkMode, setIsDarkMode }) {
               animate={{ x: 0 }}
               exit={{ x: "100%" }}
               transition={{ type: "spring", damping: 25, stiffness: 200 }}
-              className="relative w-4/5 max-w-sm h-full bg-[#FAF8F5] dark:bg-[#141210] border-l border-stone-200 dark:border-stone-800 p-6 flex flex-col justify-between shadow-2xl z-10"
+              className="relative w-4/5 max-w-sm h-full bg-stone-50 dark:bg-stone-900 border-l border-stone-200 dark:border-stone-800 p-6 flex flex-col justify-between shadow-2xl z-10"
             >
               <div>
                 <div className="flex items-center justify-between pb-6 border-b border-stone-200 dark:border-stone-800">
@@ -228,7 +228,6 @@ export default function Navbar({ isDarkMode, setIsDarkMode }) {
                         }`}
                       >
                         <span>{link.label}</span>
-                        <span className="text-xs opacity-50">→</span>
                       </a>
                     </motion.li>
                   ))}

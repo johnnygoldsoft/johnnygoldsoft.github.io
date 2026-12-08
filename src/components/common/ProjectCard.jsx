@@ -26,7 +26,7 @@ export function ProjectCard({
       transition={{ duration: 0.4, delay: index * 0.06 }}
       className="h-full"
     >
-      <Card className="group h-full flex flex-col justify-between overflow-hidden hover:shadow-lg hover:border-amber-500/40 hover:-translate-y-1 transition-all duration-300">
+      <Card className="group h-full flex flex-col justify-between overflow-hidden hover:border-amber-500/40 motion-safe:hover:-translate-y-1 transition-colors motion-safe:transition-transform duration-200 focus-visible:ring-2 focus-visible:ring-amber-500">
         <div>
           {/* Project Thumbnail Image */}
           <div
@@ -39,7 +39,7 @@ export function ProjectCard({
                 alt={title}
                 fill
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                className="object-cover object-top transition-transform duration-500 ease-out group-hover:scale-105"
+                className="object-cover object-top"
               />
             ) : (
               <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-amber-600 to-yellow-600 text-stone-950">
@@ -49,7 +49,7 @@ export function ProjectCard({
 
             {/* Category Pill */}
             <div className="absolute top-3 right-3 z-10">
-              <Badge variant="secondary" className="backdrop-blur-md bg-white/90 dark:bg-stone-900/90 text-[10px] font-bold shadow-xs">
+              <Badge variant="secondary" className="bg-stone-50 dark:bg-stone-900 text-[10px] font-bold shadow-xs">
                 {category}
               </Badge>
             </div>

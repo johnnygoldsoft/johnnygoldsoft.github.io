@@ -56,9 +56,9 @@ const TabsTrigger = React.forwardRef(({ className, value, children, ...props }, 
       aria-selected={isActive}
       onClick={() => setActiveTab && setActiveTab(value)}
       className={cn(
-        "relative inline-flex items-center justify-center whitespace-nowrap rounded-full px-4 py-1.5 text-xs font-semibold transition-all duration-200 cursor-pointer select-none",
+        "relative inline-flex items-center justify-center whitespace-nowrap rounded-full px-4 py-1.5 text-xs font-semibold transition-colors duration-200 cursor-pointer select-none focus-visible:ring-2 focus-visible:ring-amber-500",
         isActive
-          ? "bg-white text-stone-950 font-bold shadow-xs border border-stone-200/60 dark:bg-[#171412] dark:text-amber-400 dark:border-amber-500/25"
+          ? "bg-white text-stone-950 font-bold shadow-xs border border-stone-200/60 dark:bg-stone-900 dark:text-amber-400 dark:border-amber-500/25"
           : "text-stone-600 hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100 hover:bg-white/40 dark:hover:bg-stone-800/40",
         className
       )}

@@ -52,7 +52,7 @@ export function ProcessSteps() {
       <div className="mx-auto max-w-6xl">
         {/* Header */}
         <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
-          <Badge variant="default" className="text-[10px] sm:text-[11px] uppercase tracking-widest font-bold px-3 py-1 mb-2.5">
+          <Badge variant="default" className="text-xs font-semibold px-3 py-1 mb-2.5">
             Méthode
           </Badge>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-stone-900 dark:text-stone-100">
@@ -76,7 +76,7 @@ export function ProcessSteps() {
                 transition={{ duration: 0.4, delay: idx * 0.08 }}
                 className="h-full"
               >
-                <Card className="h-full flex flex-col justify-between hover:shadow-lg hover:border-amber-500/40 hover:-translate-y-1 transition-all duration-300 group">
+                <Card className="h-full flex flex-col justify-between hover:border-amber-500/40 motion-safe:hover:-translate-y-1 transition-colors motion-safe:transition-transform duration-200 group">
                   <CardHeader className="p-5 pb-2">
                     <div className="flex items-center justify-between mb-3">
                       <span className="font-mono text-xl font-bold text-amber-500/60 dark:text-amber-500/50 group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors">

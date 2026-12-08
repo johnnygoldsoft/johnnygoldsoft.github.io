@@ -128,11 +128,11 @@ export function ProjectEstimator({ onSelectEstimate }) {
   };
 
   return (
-    <section id="estimator" className="w-full px-4 py-20 sm:px-6 lg:px-8 scroll-mt-20">
+    <section id="estimator" className="w-full px-4 py-20 sm:px-6 lg:px-8 scroll-mt-20 focus-visible:outline-none">
       <div className="mx-auto max-w-6xl">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
-          <Badge variant="default" className="text-[10px] sm:text-[11px] uppercase tracking-widest font-bold px-3 py-1 mb-2.5">
+          <Badge variant="default" className="text-xs font-semibold px-3 py-1 mb-2.5">
             Simulateur
           </Badge>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-stone-900 dark:text-stone-100">
@@ -150,7 +150,7 @@ export function ProjectEstimator({ onSelectEstimate }) {
             {/* Step 1: Solution Type */}
             <Card>
               <CardHeader className="p-5 pb-3">
-                <span className="text-[11px] font-bold uppercase tracking-wider text-stone-500 dark:text-stone-400">
+                <span className="text-xs font-semibold text-stone-500 dark:text-stone-400">
                   1. Type de solution
                 </span>
               </CardHeader>
@@ -163,7 +163,7 @@ export function ProjectEstimator({ onSelectEstimate }) {
                         key={type.id}
                         type="button"
                         onClick={() => setProjectType(type.id)}
-                        className={`p-3 rounded-xl text-left transition-all cursor-pointer border flex flex-col justify-between ${
+                        className={`p-3 rounded-xl text-left transition-colors focus-visible:ring-2 focus-visible:ring-amber-500 cursor-pointer border flex flex-col justify-between ${
                           isSelected
                             ? "bg-amber-500/10 border-amber-500 dark:bg-amber-500/20 dark:border-amber-400 shadow-xs"
                             : "bg-stone-50/70 dark:bg-stone-900/50 border-stone-200/70 dark:border-stone-800 hover:border-amber-500/40 dark:hover:border-amber-500/30"
@@ -185,8 +185,8 @@ export function ProjectEstimator({ onSelectEstimate }) {
             {/* Step 2: Project Scope */}
             <Card>
               <CardHeader className="p-5 pb-3">
-                <span className="text-[11px] font-bold uppercase tracking-wider text-stone-500 dark:text-stone-400">
-                  2. Niveau d'avancement
+                <span className="text-xs font-semibold text-stone-500 dark:text-stone-400">
+                  2. Niveau d’avancement
                 </span>
               </CardHeader>
               <CardContent className="p-5 pt-0">
@@ -198,7 +198,7 @@ export function ProjectEstimator({ onSelectEstimate }) {
                         key={scope.id}
                         type="button"
                         onClick={() => setProjectScope(scope.id)}
-                        className={`p-2.5 rounded-xl text-left transition-all cursor-pointer border flex flex-col justify-between ${
+                        className={`p-2.5 rounded-xl text-left transition-colors focus-visible:ring-2 focus-visible:ring-amber-500 cursor-pointer border flex flex-col justify-between ${
                           isSelected
                             ? "bg-amber-500/10 border-amber-500 dark:bg-amber-500/20 dark:border-amber-400 shadow-xs"
                             : "bg-stone-50/70 dark:bg-stone-900/50 border-stone-200/70 dark:border-stone-800 hover:border-amber-500/40 dark:hover:border-amber-500/30"
@@ -220,7 +220,7 @@ export function ProjectEstimator({ onSelectEstimate }) {
             {/* Step 3: Timeline */}
             <Card>
               <CardHeader className="p-5 pb-3">
-                <span className="text-[11px] font-bold uppercase tracking-wider text-stone-500 dark:text-stone-400">
+                <span className="text-xs font-semibold text-stone-500 dark:text-stone-400">
                   3. Calendrier souhaité
                 </span>
               </CardHeader>
@@ -233,7 +233,7 @@ export function ProjectEstimator({ onSelectEstimate }) {
                         key={t.id}
                         type="button"
                         onClick={() => setTimeline(t.id)}
-                        className={`p-2.5 rounded-xl text-left transition-all cursor-pointer border ${
+                        className={`p-2.5 rounded-xl text-left transition-colors focus-visible:ring-2 focus-visible:ring-amber-500 cursor-pointer border ${
                           isSelected
                             ? "bg-amber-500/10 border-amber-500 dark:bg-amber-500/20 dark:border-amber-400 shadow-xs"
                             : "bg-stone-50/70 dark:bg-stone-900/50 border-stone-200/70 dark:border-stone-800 hover:border-amber-500/40 dark:hover:border-amber-500/30"
@@ -288,7 +288,7 @@ export function ProjectEstimator({ onSelectEstimate }) {
 
                 {/* Included Deliverables */}
                 <div>
-                  <h4 className="text-[10px] font-bold uppercase tracking-wider text-stone-400 mb-2">
+                  <h4 className="text-xs font-semibold text-stone-500 dark:text-stone-400 mb-2">
                     Livrables inclus :
                   </h4>
                   <ul className="space-y-1.5">

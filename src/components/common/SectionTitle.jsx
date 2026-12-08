@@ -27,7 +27,7 @@ export function SectionTitle({
           transition={{ duration: 0.4 }}
           className="mb-2.5"
         >
-          <Badge variant="default" className="text-[10px] sm:text-[11px] uppercase tracking-widest font-bold px-3 py-1">
+          <Badge variant="default" className="text-xs font-semibold px-3 py-1">
             {badge || subtitle}
           </Badge>
         </motion.div>

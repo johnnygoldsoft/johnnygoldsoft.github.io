@@ -46,7 +46,7 @@ export default function Header() {
   return (
     <section
       id="top"
-      className="relative min-h-[90vh] sm:min-h-screen w-full flex items-center justify-center pt-28 sm:pt-32 pb-16 px-4 sm:px-6 lg:px-8 overflow-hidden"
+      className="relative min-h-[90svh] sm:min-h-svh w-full flex items-center justify-center pt-28 sm:pt-32 pb-16 px-4 sm:px-6 lg:px-8 overflow-hidden focus-visible:outline-none"
     >
       <div className="max-w-6xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
         {/* Left Column: Strategic Headline & Conversion CTA */}
@@ -72,7 +72,7 @@ export default function Header() {
           >
             Concevoir des produits <br />
             <span className="text-gold-gradient">
-              digitaux d'exception.
+              digitaux d’exception.
             </span>
           </motion.h1>
 
@@ -151,7 +151,7 @@ export default function Header() {
                   alt="Jean-Claude Sassou"
                   fill
                   priority
-                  className="object-cover object-top hover:scale-102 transition-transform duration-700 ease-out"
+                  className="object-cover object-top"
                 />
 
                 {/* Subtle Gradient vignette at bottom for seamless contrast */}

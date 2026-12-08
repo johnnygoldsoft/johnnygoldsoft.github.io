@@ -47,7 +47,7 @@ export default function MobileDock({ isDarkMode, setIsDarkMode }) {
 
   return (
     <div className="fixed bottom-4 left-0 right-0 z-40 lg:hidden flex justify-center px-4 pointer-events-none">
-      <nav className="pointer-events-auto flex items-center gap-1.5 px-3 py-2 rounded-full glass-pill shadow-xl border border-stone-200/90 dark:border-amber-500/20 dark:bg-[#171412]/95 backdrop-blur-xl">
+      <nav className="pointer-events-auto flex items-center gap-1.5 px-3 py-2 rounded-full border border-stone-200/90 dark:border-amber-500/20 bg-stone-50 dark:bg-stone-900 shadow-md">
         {dockItems.map((item) => {
           const Icon = item.icon;
           const isActive = activeSection === item.id;
@@ -55,7 +55,7 @@ export default function MobileDock({ isDarkMode, setIsDarkMode }) {
             <a
               key={item.id}
               href={item.href}
-              className={`relative flex flex-col items-center justify-center p-2 rounded-full transition-all cursor-pointer ${
+              className={`relative flex flex-col items-center justify-center p-2 rounded-full transition-colors cursor-pointer focus-visible:ring-2 focus-visible:ring-amber-500 ${
                 isActive
                   ? "text-amber-700 dark:text-amber-300"
                   : "text-stone-500 hover:text-stone-800 dark:text-stone-400 dark:hover:text-white"

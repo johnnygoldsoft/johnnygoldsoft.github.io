@@ -47,12 +47,12 @@ export function FaqSection() {
   ];
 
   return (
-    <section id="faq" className="w-full px-4 py-20 sm:px-6 lg:px-8 scroll-mt-20">
+    <section id="faq" className="w-full px-4 py-20 sm:px-6 lg:px-8 scroll-mt-20 focus-visible:outline-none">
       <div className="mx-auto max-w-3xl">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
-          <Badge variant="default" className="text-[10px] sm:text-[11px] uppercase tracking-widest font-bold px-3 py-1 mb-2.5">
-            FAQ
+          <Badge variant="default" className="text-xs font-semibold px-3 py-1 mb-2.5">
+            Questions fréquentes
           </Badge>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-stone-900 dark:text-stone-100">
             Questions Fréquentes

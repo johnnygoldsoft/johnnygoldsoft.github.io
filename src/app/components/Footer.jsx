@@ -38,7 +38,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="w-full border-t border-stone-200/90 bg-[#FAF8F5]/90 backdrop-blur-md dark:border-stone-800 dark:bg-[#0C0A09]/90 pt-12 pb-10 px-4 sm:px-6 lg:px-8">
+    <footer className="w-full border-t border-stone-200/90 bg-stone-50 dark:border-stone-800 dark:bg-stone-950 pt-12 pb-10 px-4 sm:px-6 lg:px-8 focus-visible:outline-none">
       <div className="max-w-6xl mx-auto space-y-10">
         {/* Top Grid */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start justify-between">
@@ -53,13 +53,13 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-xs text-stone-500 dark:text-stone-400 max-w-sm leading-relaxed">
-              Ingénierie logicielle mobile &amp; web de précision (Flutter, Next.js, Laravel). Conçu pour la performance et l'impact réel.
+              Ingénierie logicielle mobile &amp; web de précision (Flutter, Next.js, Laravel). Conçu pour la performance et l’impact réel.
             </p>
           </div>
 
           {/* Quick Nav Links */}
           <div className="md:col-span-4 flex flex-col space-y-2">
-            <span className="text-[11px] font-bold uppercase tracking-wider text-stone-900 dark:text-stone-100 mb-0.5">
+            <span className="text-xs font-semibold text-stone-900 dark:text-stone-100 mb-0.5">
               Navigation
             </span>
             <div className="grid grid-cols-2 gap-2 text-xs text-stone-600 dark:text-stone-400">
@@ -92,8 +92,8 @@ export default function Footer() {
 
           {/* Local Time & System Status using shadcn Card and Badge */}
           <div className="md:col-span-3 space-y-2.5">
-            <span className="text-[11px] font-bold uppercase tracking-wider text-stone-900 dark:text-stone-100 mb-0.5 block">
-              Fuseau Horaire
+            <span className="text-xs font-semibold text-stone-900 dark:text-stone-100 mb-0.5 block">
+              Fuseau horaire
             </span>
             <Card className="p-3 space-y-1.5">
               <div className="flex items-center justify-between text-xs">

@@ -59,9 +59,9 @@ $ jc-cli --status
   };
 
   return (
-    <div className="relative w-full max-w-lg rounded-2xl border border-slate-200/80 bg-white/95 shadow-2xl backdrop-blur-xl dark:border-slate-800/80 dark:bg-[#0c1222]/95 overflow-hidden font-mono text-xs sm:text-sm">
+    <div className="relative w-full max-w-lg rounded-2xl border border-stone-200/80 bg-stone-50 dark:border-stone-800/80 dark:bg-stone-900 overflow-hidden font-mono text-xs sm:text-sm focus-visible:outline-none">
       {/* Terminal Titlebar */}
-      <div className="flex items-center justify-between px-4 py-3 bg-slate-100/90 dark:bg-slate-900/90 border-b border-slate-200 dark:border-slate-800">
+      <div className="flex items-center justify-between px-4 py-3 bg-stone-100 dark:bg-stone-950 border-b border-stone-200 dark:border-stone-800">
         {/* macOS Traffic Lights */}
         <div className="flex items-center gap-2">
           <span className="h-3 w-3 rounded-full bg-rose-500/90 inline-block" />
@@ -70,14 +70,14 @@ $ jc-cli --status
         </div>
 
         {/* Center Title */}
-        <div className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+        <div className="text-xs font-semibold text-stone-500 dark:text-stone-400">
           jc-sassou@studio:~
         </div>
 
         {/* Copy button */}
         <button
           onClick={handleCopy}
-          className="p-1 text-slate-400 hover:text-slate-700 dark:hover:text-white transition-colors cursor-pointer"
+          className="p-1 text-stone-400 hover:text-stone-700 dark:hover:text-white transition-colors cursor-pointer focus-visible:ring-2 focus-visible:ring-amber-500"
           title="Copier le code"
         >
           {copied ? (
@@ -89,7 +89,7 @@ $ jc-cli --status
       </div>
 
       {/* Tabs */}
-      <div className="flex items-center border-b border-slate-200 dark:border-slate-800/60 bg-slate-50/50 dark:bg-slate-950/40 px-2 pt-1 gap-1">
+      <div className="flex items-center border-b border-stone-200 dark:border-stone-800/60 bg-stone-50/50 dark:bg-stone-950/40 px-2 pt-1 gap-1">
         {[
           { id: "profile", label: "Profile.ts" },
           { id: "stack", label: "Stack.json" },
@@ -98,10 +98,10 @@ $ jc-cli --status
           <button
             key={tab.id}
             onClick={() => setActiveTab(tab.id)}
-            className={`px-3 py-1.5 rounded-t-lg text-xs font-semibold transition-all cursor-pointer ${
+            className={`px-3 py-1.5 rounded-t-lg text-xs font-semibold transition-colors focus-visible:ring-2 focus-visible:ring-amber-500 cursor-pointer ${
               activeTab === tab.id
-                ? "bg-white dark:bg-[#0c1222] text-blue-600 dark:text-cyan-400 border-t-2 border-blue-500 dark:border-cyan-400"
-                : "text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white"
+                ? "bg-stone-50 dark:bg-stone-900 text-amber-600 dark:text-amber-400 border-t-2 border-amber-500 dark:border-amber-400"
+                : "text-stone-500 hover:text-stone-800 dark:text-stone-400 dark:hover:text-white"
             }`}
           >
             {tab.label}
@@ -111,15 +111,15 @@ $ jc-cli --status
 
       {/* Code Editor Body */}
       <div className="p-4 sm:p-5 overflow-x-auto min-h-[220px] max-h-[280px]">
-        <pre className="text-slate-800 dark:text-slate-200 leading-relaxed font-mono">
+        <pre className="text-stone-800 dark:text-stone-200 leading-relaxed font-mono">
           <code>{currentText}</code>
         </pre>
       </div>
 
       {/* Terminal Status Bar */}
-      <div className="px-4 py-2 bg-slate-100/70 dark:bg-slate-950/70 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400">
+      <div className="px-4 py-2 bg-stone-100/70 dark:bg-stone-950/70 border-t border-stone-200 dark:border-stone-800 flex items-center justify-between text-[11px] text-stone-500 dark:text-stone-400">
         <div className="flex items-center gap-2">
-          <span className="h-2 w-2 rounded-full bg-emerald-500 animate-ping" />
+          <span className="h-2 w-2 rounded-full bg-emerald-500 motion-safe:animate-ping" />
           <span>TypeScript & Next.js 15 Ready</span>
         </div>
         <span>UTF-8</span>

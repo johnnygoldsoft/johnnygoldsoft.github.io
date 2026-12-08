@@ -16,7 +16,7 @@ export default function About() {
         <SectionTitle
           badge="Profil"
           title="Parcours & Philosophie"
-          description="Ingénieur logiciel & designer, alliant rigueur technique et ergonomie centrée sur l'humain."
+          description="Ingénieur logiciel & designer, alliant rigueur technique et ergonomie centrée sur l’humain."
         />
 
         {/* Tab Switcher using shadcn/ui Tabs */}
@@ -24,7 +24,7 @@ export default function About() {
           <div className="flex justify-center mb-8">
             <TabsList>
               <TabsTrigger value="overview">
-                Vue d'Ensemble
+                Vue d’ensemble
               </TabsTrigger>
               <TabsTrigger value="timeline">
                 Expériences &amp; Diplômes

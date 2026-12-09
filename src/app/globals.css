@@ -6,23 +6,7 @@
 @import "./tokens.css";
 @import "./base.css" layer(base);
 
-@custom-variant dark (&:where(.dark, .dark *));
-
 :root {
-  --background: var(--color-paper);
-  --foreground: var(--color-ink);
-  --card: var(--color-paper-2);
-  --card-foreground: var(--color-ink);
-  --border: var(--color-rule);
-  --primary-gold: var(--color-accent);
-  --primary-gold-hover: var(--color-focus);
-  --primary-gold-glow: color-mix(in oklab, var(--color-accent) 20%, transparent);
-  --accent-bronze: var(--color-accent);
-  --accent-emerald: var(--color-success);
-  --muted: var(--color-muted);
-}
-
-.dark {
   --background: var(--color-paper);
   --foreground: var(--color-ink);
   --card: var(--color-paper-2);

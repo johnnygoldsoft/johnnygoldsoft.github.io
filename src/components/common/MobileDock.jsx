@@ -14,7 +14,7 @@ import {
   IconWhatsapp,
 } from "@/components/ui/Icons";
 
-export default function MobileDock({ isDarkMode, setIsDarkMode }) {
+export default function MobileDock() {
   const [activeSection, setActiveSection] = useState("top");
 
   useEffect(() => {
@@ -84,21 +84,6 @@ export default function MobileDock({ isDarkMode, setIsDarkMode }) {
         >
           <IconWhatsapp className="w-5 h-5" />
         </a>
-
-        <div className="w-[1px] h-5 bg-stone-200 dark:bg-stone-800 mx-0.5" />
-
-        {/* Theme Toggle in Dock */}
-        <button
-          onClick={() => setIsDarkMode(!isDarkMode)}
-          aria-label="Basculer le thème"
-          className="p-2 rounded-full text-stone-600 dark:text-stone-300 hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors cursor-pointer"
-        >
-          {isDarkMode ? (
-            <IconSun className="w-5 h-5 text-amber-400" />
-          ) : (
-            <IconMoon className="w-5 h-5 text-stone-700" />
-          )}
-        </button>
       </nav>
     </div>
   );

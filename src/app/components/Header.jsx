@@ -100,7 +100,7 @@ export default function Header() {
             transition={{ duration: 0.5, delay: 0.16 }}
             className="mt-3 text-sm sm:text-base text-stone-600 dark:text-stone-300 max-w-lg leading-relaxed"
           >
-            Ingénieur logiciel &amp; designer UI/UX. J'accompagne startups et entreprises dans la conception d'applications mobiles réactives (<strong>Flutter</strong>) et de plateformes web d'envergure (<strong>Next.js 15, Laravel</strong>).
+            Ingénieur logiciel &amp; designer UI/UX. J'accompagne startups et entreprises dans la conception d'applications mobiles réactives (<strong>Flutter</strong>) et de plateformes web d'envergure (<strong>Next.js 16, Laravel</strong>).
           </motion.p>
 
           {/* Conversion CTA Dock using shadcn/ui Buttons */}

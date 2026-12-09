@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 import Navbar from "./components/Navbar";
 import Header from "./components/Header";
 import { TrustBar } from "@/components/common/TrustBar";
@@ -16,36 +16,7 @@ import MobileDock from "@/components/common/MobileDock";
 import { BackgroundMatrix } from "@/components/ui/BackgroundMatrix";
 
 export default function Home() {
-  const [isDarkMode, setIsDarkMode] = useState(false);
-  const [mounted, setMounted] = useState(false);
   const [prefilledContact, setPrefilledContact] = useState(null);
-
-  useEffect(() => {
-    setMounted(true);
-    const storedTheme = localStorage.getItem("theme");
-    if (
-      storedTheme === "dark" ||
-      (!storedTheme &&
-        window.matchMedia("(prefers-color-scheme: dark)").matches)
-    ) {
-      setIsDarkMode(true);
-      document.documentElement.classList.add("dark");
-    } else {
-      setIsDarkMode(false);
-      document.documentElement.classList.remove("dark");
-    }
-  }, []);
-
-  useEffect(() => {
-    if (!mounted) return;
-    if (isDarkMode) {
-      document.documentElement.classList.add("dark");
-      localStorage.setItem("theme", "dark");
-    } else {
-      document.documentElement.classList.remove("dark");
-      localStorage.setItem("theme", "light");
-    }
-  }, [isDarkMode, mounted]);
 
   const handleSelectEstimate = (estimateData) => {
     setPrefilledContact(estimateData);
@@ -64,7 +35,7 @@ export default function Home() {
       <BackgroundMatrix />
 
       {/* Top Floating Navbar (Desktop) */}
-      <Navbar isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />
+      <Navbar />
 
       {/* Main Conversion Journey */}
       <main className="flex-1 pb-20 lg:pb-0">
@@ -87,7 +58,7 @@ export default function Home() {
         <ProjectEstimator onSelectEstimate={handleSelectEstimate} />
 
         {/* 7. About Me & Technical Specializations */}
-        <About isDarkMode={isDarkMode} />
+        <About />
 
         {/* 8. FAQ Addressing Client Objections */}
         <FaqSection />
@@ -97,10 +68,10 @@ export default function Home() {
       </main>
 
       {/* Footer */}
-      <Footer isDarkMode={isDarkMode} />
+      <Footer />
 
       {/* Bottom Floating Navigation Dock (Mobile Touch) */}
-      <MobileDock isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />
+      <MobileDock />
     </div>
   );
 }

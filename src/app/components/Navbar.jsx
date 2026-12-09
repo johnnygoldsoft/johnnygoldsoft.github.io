@@ -12,7 +12,7 @@ import {
 } from "@/components/ui/Icons";
 import { Button } from "@/components/ui/button";
 
-export default function Navbar({ isDarkMode, setIsDarkMode }) {
+export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState("top");
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -125,23 +125,8 @@ export default function Navbar({ isDarkMode, setIsDarkMode }) {
             })}
           </ul>
 
-          {/* Actions: Theme Toggle & Primary CTA using shadcn/ui Button */}
+          {/* Actions: Primary CTA using shadcn/ui Button */}
           <div className="flex items-center gap-2">
-            {/* Theme Toggle Button */}
-            <Button
-              variant="outline"
-              size="icon"
-              onClick={() => setIsDarkMode(!isDarkMode)}
-              aria-label="Basculer le thème"
-              className="rounded-full h-9 w-9 bg-white/80 dark:bg-stone-850/80 border-stone-200/80 dark:border-stone-700/80"
-            >
-              {isDarkMode ? (
-                <IconSun className="w-4 h-4 text-amber-400" />
-              ) : (
-                <IconMoon className="w-4 h-4 text-stone-700" />
-              )}
-            </Button>
-
             {/* CTA Devis Button */}
             <a href="#estimator" className="hidden sm:inline-flex">
               <Button size="sm" variant="default" className="text-xs font-bold shadow-xs">

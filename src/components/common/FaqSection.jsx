@@ -84,7 +84,7 @@ export function FaqSection() {
               </p>
             </div>
             <a
-              href="https://wa.me/22893892742?text=Bonjour%20Jean-Claude%2C%20j%27aimerais%20vous%20poser%20une%20question%20sur%20mon%20projet"
+              href="https://wa.me/+22879796460?text=Bonjour%20Jean-Claude%2C%20j%27aimerais%20vous%20poser%20une%20question%20sur%20mon%20projet"
               target="_blank"
               rel="noopener noreferrer"
             >

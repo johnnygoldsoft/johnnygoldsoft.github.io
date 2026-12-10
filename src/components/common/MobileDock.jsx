@@ -55,11 +55,10 @@ export default function MobileDock() {
             <a
               key={item.id}
               href={item.href}
-              className={`relative flex flex-col items-center justify-center p-2 rounded-full transition-colors cursor-pointer focus-visible:ring-2 focus-visible:ring-amber-500 ${
-                isActive
+              className={`relative flex flex-col items-center justify-center p-2 rounded-full transition-colors cursor-pointer focus-visible:ring-2 focus-visible:ring-amber-500 ${isActive
                   ? "text-amber-700 dark:text-amber-300"
                   : "text-stone-500 hover:text-stone-800 dark:text-stone-400 dark:hover:text-white"
-              }`}
+                }`}
               aria-label={item.label}
             >
               {isActive && (
@@ -76,7 +75,7 @@ export default function MobileDock() {
 
         {/* WhatsApp Fast Link in Dock */}
         <a
-          href="https://wa.me/22893892742?text=Bonjour%20Jean-Claude%2C%20je%20d%C3%A9sire%20%C3%A9changer%20sur%20mon%20projet."
+          href="https://wa.me/+22879796460?text=Bonjour%20Jean-Claude%2C%20je%20d%C3%A9sire%20%C3%A9changer%20sur%20mon%20projet."
           target="_blank"
           rel="noopener noreferrer"
           aria-label="WhatsApp"

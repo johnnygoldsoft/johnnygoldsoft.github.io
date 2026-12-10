@@ -158,7 +158,7 @@ export default function Contact({ prefilledData }) {
                   </span>
                 </div>
                 <a
-                  href="https://wa.me/22893892742?text=Bonjour%20Jean-Claude%2C%20je%20souhaite%20%C3%A9changer%20avec%20vous%20sur%20mon%20projet."
+                  href="https://wa.me/+22879796460?text=Bonjour%20Jean-Claude%2C%20je%20souhaite%20%C3%A9changer%20avec%20vous%20sur%20mon%20projet."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block"
@@ -265,11 +265,10 @@ export default function Contact({ prefilledData }) {
                         key={type}
                         type="button"
                         onClick={() => setSelectedType(type)}
-                        className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition-colors focus-visible:ring-2 focus-visible:ring-amber-500 cursor-pointer ${
-                          selectedType === type
+                        className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition-colors focus-visible:ring-2 focus-visible:ring-amber-500 cursor-pointer ${selectedType === type
                             ? "bg-gradient-to-r from-amber-500 via-amber-400 to-yellow-500 text-stone-950 font-bold shadow-xs"
                             : "bg-stone-100 dark:bg-stone-850 text-stone-600 dark:text-stone-300 hover:bg-stone-200 dark:hover:bg-stone-800 border border-stone-200/60 dark:border-stone-750"
-                        }`}
+                          }`}
                       >
                         {type}
                       </button>
@@ -353,11 +352,10 @@ export default function Contact({ prefilledData }) {
                     <motion.div
                       initial={{ opacity: 0, y: 10 }}
                       animate={{ opacity: 1, y: 0 }}
-                      className={`text-xs font-bold p-3 rounded-xl flex items-center gap-2 ${
-                        isSuccess
+                      className={`text-xs font-bold p-3 rounded-xl flex items-center gap-2 ${isSuccess
                           ? "bg-emerald-50 text-emerald-700 border border-emerald-200 dark:bg-emerald-950/40 dark:text-emerald-300 dark:border-emerald-800"
                           : "bg-red-50 text-red-700 border border-red-200 dark:bg-red-950/40 dark:text-red-300 dark:border-red-800"
-                      }`}
+                        }`}
                     >
                       {isSuccess ? (
                         <IconCheck className="w-4 h-4 text-emerald-500 shrink-0" />

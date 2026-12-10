@@ -125,7 +125,7 @@ export default function Footer() {
             {/* Socials & WhatsApp */}
             <div className="flex items-center gap-1.5">
               <a
-                href="https://wa.me/22893892742?text=Bonjour%20Jean-Claude"
+                href="https://wa.me/+22879796460?text=Bonjour%20Jean-Claude"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="WhatsApp"

@@ -73,11 +73,10 @@ export default function Navbar() {
       {/* Floating Island Navbar */}
       <header className="fixed top-0 left-0 right-0 z-40 flex justify-center px-4 pt-3 sm:pt-4 pointer-events-none">
         <nav
-          className={`pointer-events-auto w-full max-w-5xl rounded-full px-4 sm:px-6 py-2.5 sm:py-3 flex items-center justify-between transition-colors duration-300 focus-visible:outline-none ${
-            isScrolled
+          className={`pointer-events-auto w-full max-w-5xl rounded-full px-4 sm:px-6 py-2.5 sm:py-3 flex items-center justify-between transition-colors duration-300 focus-visible:outline-none ${isScrolled
               ? "glass-pill shadow-md border border-stone-200/90 dark:border-amber-500/20"
               : "bg-white/70 backdrop-blur-md border border-stone-200/70 dark:border-amber-500/10"
-          }`}
+            }`}
         >
           {/* Logo Brand */}
           <a
@@ -105,11 +104,10 @@ export default function Navbar() {
                 <li key={link.id}>
                   <a
                     href={link.href}
-                    className={`relative px-3.5 py-1.5 rounded-full text-xs font-semibold transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-amber-500 ${
-                      isActive
+                    className={`relative px-3.5 py-1.5 rounded-full text-xs font-semibold transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-amber-500 ${isActive
                         ? "text-amber-700 dark:text-amber-300 font-bold"
                         : "text-stone-600 hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100"
-                    }`}
+                      }`}
                   >
                     {isActive && (
                       <motion.div
@@ -206,11 +204,10 @@ export default function Navbar() {
                       <a
                         href={link.href}
                         onClick={() => setIsMobileMenuOpen(false)}
-                        className={`flex items-center justify-between px-4 py-2.5 rounded-xl font-semibold text-sm transition-colors ${
-                          activeSection === link.id
+                        className={`flex items-center justify-between px-4 py-2.5 rounded-xl font-semibold text-sm transition-colors ${activeSection === link.id
                             ? "bg-amber-500/10 text-amber-700 dark:text-amber-300 font-bold"
                             : "text-stone-700 hover:bg-stone-100 dark:text-stone-300 dark:hover:bg-stone-800/60"
-                        }`}
+                          }`}
                       >
                         <span>{link.label}</span>
                       </a>
@@ -222,7 +219,7 @@ export default function Navbar() {
               {/* Drawer Footer Actions */}
               <div className="pt-6 border-t border-stone-200 dark:border-stone-800 space-y-3">
                 <a
-                  href="https://wa.me/22893892742?text=Bonjour%20Jean-Claude%2C%20je%20souhaite%20%C3%A9changer%20avec%20vous."
+                  href="https://wa.me/+22879796460?text=Bonjour%20Jean-Claude%2C%20je%20souhaite%20%C3%A9changer%20avec%20vous."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block"

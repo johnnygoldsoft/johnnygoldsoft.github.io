@@ -181,7 +181,7 @@ export default function Header() {
 
                   {/* Compact Tech Stack Badges */}
                   <div className="flex flex-wrap gap-1">
-                    {["Flutter 3", "Next.js 15", "React 19", "Laravel", "Figma"].map((tech) => (
+                    {["Flutter 3", "Next.js 16", "React 19", "Laravel", "Figma"].map((tech) => (
                       <Badge
                         key={tech}
                         variant="secondary"
@@ -195,7 +195,7 @@ export default function Header() {
                   {/* Quick Action Channels */}
                   <div className="pt-1.5 flex items-center gap-1.5">
                     <a
-                      href="https://wa.me/22893892742?text=Bonjour%20Jean-Claude%2C%20je%20d%C3%A9sire%20discuter%20d%27un%20projet%20avec%20vous."
+                      href="https://wa.me/+22879796460?text=Bonjour%20Jean-Claude%2C%20je%20d%C3%A9sire%20discuter%20d%27un%20projet%20avec%20vous."
                       target="_blank"
                       rel="noopener noreferrer"
                       className="flex-1"

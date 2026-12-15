@@ -44,9 +44,9 @@ export default function Loader({ children }) {
                 <span className="font-bold text-sm tracking-tight text-stone-900">
                   Johnny Gold Soft
                 </span>
-                <span className="text-xs text-stone-500 font-medium mt-0.5">
+                {/* <span className="text-xs text-stone-500 font-medium mt-0.5">
                   Atelier digital, Lomé
-                </span>
+                </span> */}
               </div>
 
               {/* Clean Progress Bar */}
